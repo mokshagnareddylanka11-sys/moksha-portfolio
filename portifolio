@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mokshagna Reddy Lanka | Portfolio</title>
+<meta name="description" content="Mokshagna Reddy Lanka (Moksha), social media creative. Grew Decoding AI from 30K to 100K followers in under 3 months and manages content for Vaibhav Sisinty's 2M+ audience.">
+<meta property="og:title" content="Mokshagna Reddy Lanka | Social Media Creative">
+<meta property="og:description" content="Content strategy, hooks, scripting and growth for Instagram and X.">
+<meta property="og:type" content="website">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
 
@@ -17,7 +21,7 @@
     --cream: #FFF8F0;
     --dark: #1a1a1a;
     --text: #2d2d2d;
-    --text-light: #777;
+    --text-light: #5c5c5c;
     --white: #ffffff;
   }
 
@@ -74,6 +78,8 @@
   /* === HERO === */
   .hero {
     min-height: 100vh;
+    max-width: 1200px;
+    margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
     position: relative;
@@ -82,7 +88,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 8rem 4rem 4rem 6rem;
+    padding: 8rem 3rem 4rem 6rem;
     position: relative;
     z-index: 2;
   }
@@ -283,7 +289,7 @@
 
   /* === STATS === */
   .stats-section {
-    padding: 5rem 6rem;
+    padding: 3.5rem 6rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
@@ -327,7 +333,7 @@
 
   /* === SECTION HEADERS === */
   .section-header {
-    padding: 4rem 6rem 2rem;
+    padding: 3rem 6rem 1.5rem;
     max-width: 1200px;
     margin: 0 auto;
     display: flex;
@@ -354,16 +360,18 @@
 
   /* === WORK CARDS === */
   .work-section {
-    padding: 1rem 6rem 5rem;
+    padding: 1rem 6rem 3rem;
     max-width: 1200px;
     margin: 0 auto;
   }
   .work-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
   }
   .work-card {
+    display: flex;
+    flex-direction: column;
     background: var(--white);
     border-radius: 24px;
     overflow: hidden;
@@ -387,6 +395,20 @@
   .work-card:nth-child(1) .work-card-icon { background: linear-gradient(135deg, #FF6B35, #FF8C61); }
   .work-card:nth-child(2) .work-card-icon { background: linear-gradient(135deg, #FFBE0B, #FF6B35); }
   .work-card:nth-child(3) .work-card-icon { background: linear-gradient(135deg, #FB5607, #FF8C61); }
+  .work-card:nth-child(4) .work-card-icon { background: linear-gradient(135deg, #FF8C61, #FFBE0B); }
+  .work-result {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 0.6rem;
+  }
+  .also-worked {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-light);
+  }
+  .also-worked strong { color: var(--dark); font-weight: 600; }
   .work-card h3 {
     font-family: 'Syne', sans-serif;
     font-size: 1.3rem;
@@ -406,6 +428,7 @@
     line-height: 1.7;
     padding-bottom: 2rem;
   }
+  .work-card-top { flex: 1; }
   .work-card-bottom {
     background: linear-gradient(135deg, rgba(255,107,53,0.05), rgba(255,190,11,0.05));
     padding: 1rem 2rem;
@@ -424,7 +447,7 @@
 
   /* === SAMPLES === */
   .samples-section {
-    padding: 1rem 6rem 5rem;
+    padding: 1rem 6rem 3rem;
     max-width: 1200px;
     margin: 0 auto;
   }
@@ -507,11 +530,27 @@
   }
   .sample-card:hover .play-btn { transform: scale(1.15); box-shadow: 0 6px 25px rgba(255,107,53,0.25); }
   .play-btn svg { width: 18px; height: 18px; fill: var(--orange); margin-left: 3px; }
+  .sample-thumb img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+  }
   .sample-info {
     padding: 1rem 1.5rem 1.2rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 0.8rem;
+  }
+  .sample-info .stats {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--text-light);
+    margin-top: 0.25rem;
+    font-weight: 500;
   }
   .sample-info .label {
     font-family: 'Syne', sans-serif;
@@ -528,7 +567,7 @@
 
   /* === ABOUT === */
   .about-section {
-    padding: 5rem 6rem;
+    padding: 3rem 6rem;
     max-width: 1200px;
     margin: 0 auto;
   }
@@ -615,7 +654,7 @@
 
   /* === CONTACT === */
   .contact-section {
-    padding: 5rem 6rem;
+    padding: 3rem 6rem;
     max-width: 1200px;
     margin: 0 auto;
   }
@@ -727,7 +766,10 @@
     .about-layout { grid-template-columns: 1fr; }
     .contact-card { padding: 3rem 2rem; }
     nav { padding: 1rem 1.5rem; }
-    .stats-section { grid-template-columns: 1fr; }
+    .stats-section { grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
+    .stat-card { padding: 1.5rem 0.8rem; }
+    .stat-number { font-size: 2rem; }
+    .work-grid { grid-template-columns: 1fr; }
     .skills-grid { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 550px) {
@@ -740,13 +782,13 @@
   /* === ANIMATIONS === */
   .reveal {
     opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1);
+    transform: translateY(16px);
+    transition: opacity 0.45s ease-out, transform 0.45s ease-out;
   }
   .reveal.visible { opacity: 1; transform: translateY(0); }
-  .reveal-delay-1 { transition-delay: 0.1s; }
-  .reveal-delay-2 { transition-delay: 0.2s; }
-  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-1 { transition-delay: 0.05s; }
+  .reveal-delay-2 { transition-delay: 0.1s; }
+  .reveal-delay-3 { transition-delay: 0.15s; }
 </style>
 </head>
 <body>
@@ -771,7 +813,7 @@
       <span class="line2">Reddy Lanka</span><br>
       <span class="line3">Social Media Creative</span>
     </h1>
-    <p class="hero-desc">I figure out what makes people stop, engage, and share, then build content strategies around it. Currently creating for audiences of 2M+ across Instagram and X.</p>
+    <p class="hero-desc">I figure out what makes people stop, engage, and share, then build content strategies around it. I grew Decoding AI from 30K to 100K followers in under 3 months, and I currently run content for Vaibhav Sisinty's 2M+ audience across Instagram and X.</p>
     <div class="hero-ctas">
       <a href="#contact" class="btn-primary">Get in Touch <span class="btn-arrow">&rarr;</span></a>
       <a href="#work" class="btn-secondary">See my work <span class="btn-arrow">&darr;</span></a>
@@ -815,14 +857,14 @@
 <div class="stats-section">
   <div class="stat-card reveal">
     <div class="stat-number">2M<span>+</span></div>
-    <div class="stat-label">Total Audience Reach</div>
+    <div class="stat-label">Audience I create for</div>
   </div>
   <div class="stat-card reveal reveal-delay-1">
-    <div class="stat-number">350K<span>+</span></div>
-    <div class="stat-label">Community Built</div>
+    <div class="stat-number">70K<span>+</span></div>
+    <div class="stat-label">Followers grown in 3 months</div>
   </div>
   <div class="stat-card reveal reveal-delay-2">
-    <div class="stat-number">3<span>+</span></div>
+    <div class="stat-number">7</div>
     <div class="stat-label">Brands Managed</div>
   </div>
 </div>
@@ -836,10 +878,25 @@
   <div class="work-grid">
     <div class="work-card reveal">
       <div class="work-card-top">
+        <div class="work-card-icon">D</div>
+        <h3>Decoding AI</h3>
+        <div class="work-metric">129K followers</div>
+        <div class="work-result">30K &rarr; 100K followers in under 3 months</div>
+        <p class="work-desc">Owned the content engine end to end: topic research, ideation, hooks and scripting for every reel on this AI education page.</p>
+      </div>
+      <div class="work-card-bottom">
+        <span class="work-tag">Research</span>
+        <span class="work-tag">Hooks</span>
+        <span class="work-tag">Scripting</span>
+        <span class="work-tag">Growth</span>
+      </div>
+    </div>
+    <div class="work-card reveal reveal-delay-1">
+      <div class="work-card-top">
         <div class="work-card-icon">M</div>
         <h3>Melody Mocktail</h3>
         <div class="work-metric">350K+ followers</div>
-        <p class="work-desc">Instagram management, content creation, and end to end social media execution. Growing and engaging a large consumer community.</p>
+        <p class="work-desc">Instagram management, content creation, and end to end social media execution, including an original podcast-style reel series. Growing and engaging a large consumer community.</p>
       </div>
       <div class="work-card-bottom">
         <span class="work-tag">Instagram</span>
@@ -847,7 +904,7 @@
         <span class="work-tag">Community</span>
       </div>
     </div>
-    <div class="work-card reveal reveal-delay-1">
+    <div class="work-card reveal">
       <div class="work-card-top">
         <div class="work-card-icon">V</div>
         <h3>Vaibhav Sisinty</h3>
@@ -866,15 +923,16 @@
         <div class="work-card-icon">E</div>
         <h3>Edu Mocktail</h3>
         <div class="work-metric">EdTech Venture</div>
-        <p class="work-desc">On camera brand promotion, featuring in reels to drive awareness and engagement for the education vertical.</p>
+        <p class="work-desc">Concept, scripting and on camera brand promotion in reels to drive awareness and engagement for the education vertical.</p>
       </div>
       <div class="work-card-bottom">
         <span class="work-tag">Reels</span>
         <span class="work-tag">On Camera</span>
-        <span class="work-tag">EdTech</span>
+        <span class="work-tag">Scripting</span>
       </div>
     </div>
   </div>
+  <p class="also-worked">Also worked with <strong>Somireddy Law</strong>, <strong>Believer Brew House</strong> and <strong>Digi Mocktail</strong>.</p>
 </div>
 
 <!-- SAMPLES -->
@@ -886,36 +944,48 @@
   <div class="sample-category-label"><span class="cat-line"></span> Vaibhav Sisinty</div>
   <div class="samples-grid">
     <a href="https://www.instagram.com/reel/Dba5qI5NGci/" target="_blank" rel="noopener" class="sample-card reveal">
-      <div class="sample-thumb melody"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div>
-      <div class="sample-info"><span class="label">Instagram Reel</span><span class="arrow">&nearr;</span></div>
+      <div class="sample-thumb melody"><img src="images/vaibhav-reel-1.jpg" alt="Reel cover: Elon Musk says money won't matter in ten years" loading="lazy"></div>
+      <div class="sample-info"><span class="label">Elon Musk: money won't matter in 10 years<span class="stats">24.5K likes &middot; 22.4K shares</span></span><span class="arrow">&nearr;</span></div>
     </a>
     <a href="https://www.instagram.com/reel/DbN-5NwTjlm/" target="_blank" rel="noopener" class="sample-card reveal reveal-delay-1">
-      <div class="sample-thumb melody"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div>
-      <div class="sample-info"><span class="label">Instagram Reel</span><span class="arrow">&nearr;</span></div>
+      <div class="sample-thumb melody"><img src="images/vaibhav-reel-2.jpg" alt="Reel cover: agentic coding benchmark chart" loading="lazy"></div>
+      <div class="sample-info"><span class="label">AI coding models, cost vs performance<span class="stats">3,071 likes &middot; 768 shares</span></span><span class="arrow">&nearr;</span></div>
     </a>
     <a href="https://www.instagram.com/reel/DbdmXiHA6b7/" target="_blank" rel="noopener" class="sample-card reveal reveal-delay-2">
-      <div class="sample-thumb melody"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div>
-      <div class="sample-info"><span class="label">Instagram Reel</span><span class="arrow">&nearr;</span></div>
+      <div class="sample-thumb melody"><img src="images/vaibhav-reel-3.jpg" alt="Reel cover: Can't believe Claude is doing this" loading="lazy"></div>
+      <div class="sample-info"><span class="label">&ldquo;Can't believe Claude is doing this&rdquo;<span class="stats">26.4K likes &middot; 4,628 shares</span></span><span class="arrow">&nearr;</span></div>
     </a>
   </div>
 
-  <div class="sample-category-label"><span class="cat-line"></span> Edu Mocktail, Featuring Me</div>
+  <div class="sample-category-label"><span class="cat-line"></span> Melody Mocktail, podcast series I created</div>
   <div class="samples-grid">
-    <a href="https://www.instagram.com/reel/DQ5kpoiDU35/" target="_blank" rel="noopener" class="sample-card reveal">
-      <div class="sample-thumb edu"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div>
-      <div class="sample-info"><span class="label">Brand Promo Reel</span><span class="arrow">&nearr;</span></div>
+    <a href="https://www.instagram.com/reel/DL_PkhiAd3x/" target="_blank" rel="noopener" class="sample-card reveal">
+      <div class="sample-thumb melody"><img src="images/melody-podcast-1.jpg" alt="Podcast episode 1 cover: We forgot how to be happy" loading="lazy"></div>
+      <div class="sample-info"><span class="label">Ep 1: We forgot how to be happy<span class="stats">Podcast reel series</span></span><span class="arrow">&nearr;</span></div>
     </a>
-    <a href="https://www.instagram.com/reel/DNQ-w2rpdtZ/" target="_blank" rel="noopener" class="sample-card reveal reveal-delay-1">
-      <div class="sample-thumb edu"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div>
-      <div class="sample-info"><span class="label">Brand Promo Reel</span><span class="arrow">&nearr;</span></div>
+    <a href="https://www.instagram.com/reel/DMA4t6-gy5l/" target="_blank" rel="noopener" class="sample-card reveal reveal-delay-1">
+      <div class="sample-thumb melody"><img src="images/melody-podcast-2.jpg" alt="Podcast episode 2 cover: Still figuring it out" loading="lazy"></div>
+      <div class="sample-info"><span class="label">Ep 2: Still figuring it out<span class="stats">Podcast reel series</span></span><span class="arrow">&nearr;</span></div>
+    </a>
+    <a href="https://www.instagram.com/reel/DMJRh70gkl1/" target="_blank" rel="noopener" class="sample-card reveal reveal-delay-2">
+      <div class="sample-thumb melody"><img src="images/melody-podcast-3.jpg" alt="Podcast episode 3 cover: The art of noticing" loading="lazy"></div>
+      <div class="sample-info"><span class="label">Ep 3: The art of noticing<span class="stats">Podcast reel series</span></span><span class="arrow">&nearr;</span></div>
     </a>
   </div>
 
-  <div class="sample-category-label"><span class="cat-line"></span> Concept & Scripting</div>
+  <div class="sample-category-label"><span class="cat-line"></span> Edu Mocktail, concept, scripting and on camera</div>
   <div class="samples-grid">
-    <a href="https://www.instagram.com/reel/DNjuIL_IKH4/" target="_blank" rel="noopener" class="sample-card reveal">
-      <div class="sample-thumb concept"><div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div></div>
-      <div class="sample-info"><span class="label">Concept &amp; Script</span><span class="arrow">&nearr;</span></div>
+    <a href="https://www.instagram.com/reel/DNQ-w2rpdtZ/" target="_blank" rel="noopener" class="sample-card reveal">
+      <div class="sample-thumb edu"><img src="images/edu-reel-2.jpg" alt="Reel cover: two people chatting on a bench in a skit" loading="lazy"></div>
+      <div class="sample-info"><span class="label">Skit-style brand promo<span class="stats">1,008 likes &middot; 84 shares</span></span><span class="arrow">&nearr;</span></div>
+    </a>
+    <a href="https://www.instagram.com/reel/DNjuIL_IKH4/" target="_blank" rel="noopener" class="sample-card reveal reveal-delay-1">
+      <div class="sample-thumb concept"><img src="images/concept-reel-1.jpg" alt="Reel cover: two people in a skit for Edu Mocktail" loading="lazy"></div>
+      <div class="sample-info"><span class="label">Concept &amp; script: campus skit<span class="stats">508 likes &middot; 54 shares</span></span><span class="arrow">&nearr;</span></div>
+    </a>
+    <a href="https://www.instagram.com/reel/DQ5kpoiDU35/" target="_blank" rel="noopener" class="sample-card reveal reveal-delay-2">
+      <div class="sample-thumb edu"><img src="images/edu-reel-1.jpg" alt="Reel cover: Moksha speaking on camera for Edu Mocktail" loading="lazy"></div>
+      <div class="sample-info"><span class="label">On camera brand promo<span class="stats">230 likes &middot; 59 shares</span></span><span class="arrow">&nearr;</span></div>
     </a>
   </div>
 </div>
@@ -929,6 +999,7 @@
     <div class="about-text-block reveal">
       <h3>People call me <span>Moksha</span>.</h3>
       <p>I'm a creative and curious social media professional who genuinely enjoys figuring out what makes people stop, engage, and share. I'm passionate about content, always looking to experiment with new ideas, and I believe in learning something new every day.</p>
+      <p>I grew Decoding AI, an AI education page, from 30K to 100K followers in under 3 months by owning research, ideation, hooks and scripting.</p>
       <p>I've managed the Instagram page for Melody Mocktail, growing and managing a community of 350K+ followers. I currently work on Instagram and X for Vaibhav Sisinty, who has 2M+ followers, where I handle content ideation, strategy, copywriting, and day to day content.</p>
       <p>I enjoy combining creativity with data. Looking at what works, understanding why it works, and using those insights to create better content.</p>
     </div>
@@ -959,13 +1030,17 @@
     <div class="contact-btns">
       <a href="mailto:mokshagnareddylanka@gmail.com" class="contact-btn-primary">Email Me <span>&rarr;</span></a>
       <a href="tel:+919985570293" class="contact-btn-outline">+91 99855 70293</a>
+      <!-- Add your own profile links here, for example:
+      <a href="https://www.linkedin.com/in/YOUR-HANDLE/" target="_blank" rel="noopener" class="contact-btn-outline">LinkedIn</a>
+      <a href="https://www.instagram.com/YOUR-HANDLE/" target="_blank" rel="noopener" class="contact-btn-outline">Instagram</a>
+      -->
     </div>
   </div>
 </div>
 
 <footer>
   <span>&copy; 2026 Mokshagna Reddy Lanka</span>
-  <span>Designed with <a href="#">care</a></span>
+  <span>Designed with care</span>
 </footer>
 
 <script>
@@ -977,7 +1052,7 @@
         revealObserver.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.05, rootMargin: "0px 0px -40px 0px" });
   document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
   // Nav shadow on scroll
